@@ -33,7 +33,7 @@ jobs:
         run: rustup toolchain install stable --profile minimal --target ${{ matrix.target }} --no-self-update && rustup default stable
       # Cross linker/runner for the Linux target that isn't the runner's arch.
       - if: ${{ matrix.cross }}
-        uses: taiki-e/setup-cross-toolchain-action@926f9eb3af2b3f41b71e29cebb5615c3114be767 # v1.44.0
+        uses: taiki-e/setup-cross-toolchain-action@be8cad6b026df20e8391bf21ae06f34a569cf34a # v1.46.1
         with:
           target: ${{ matrix.target }}
       - run: cargo build -p anitomy-ng-c --release --target ${{ matrix.target }}
